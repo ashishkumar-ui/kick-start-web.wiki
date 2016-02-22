@@ -1,5 +1,5 @@
-Welcome to the kick-start-web wiki!
-
+### Welcome to the {{Kick Start Web}} wiki!
+***
 Kick Start Web is a light weight UI framework packed with lot of features integrated in it. This is formed for very custom needs to start a RESTful web application. This framework is an integrated suite of all the good web-tools avaialble.
 
 Here are the features listed of it:
