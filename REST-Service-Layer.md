@@ -21,4 +21,6 @@ http.post(options);</pre>
 ## Configuration
 You can set/change basic configuration of the service API you have here. In the referenced JS file of it, it sets the root path from `js/globals/app-config.js` which is been prepended in each **http** call you are trying to make.
 
-Watch the line: `this.url = appConfig.urls.restRoot + this.url;` which comes under the `beforesend` setting of the ajax.
+Watch the line: `this.url = appConfig.urls.restRoot + this.url;` which comes under the `beforesend` setting of the ajax. 
+
+If anything is there in terms of global ERROR handling, you can put it within the **defaultSettings.error** function before we execute the **errorCallback** of that respective http request.
