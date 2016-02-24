@@ -5,10 +5,10 @@ Kick Start Web is a light weight UI framework packed with lot of features integr
 Here are the features listed of it:
 * Modular code
 * Uses RequireJS
-* Ajax service wrapper
-* Templating Manager
-* REST API standalone configuration
-* Application level standalone configuration
-* Internationlizaton (i18n) integrated for base HTML and templating
+* [Ajax service wrapper](/ashishanexpert/kick-start-web/wiki/REST-Service-Layer)
+* [Templating Manager](/ashishanexpert/kick-start-web/wiki/Template-Manager)
+* [REST API standalone configuration](/ashishanexpert/kick-start-web/wiki/REST-Url-Configuration)
+* [Application level standalone configuration](/ashishanexpert/kick-start-web/wiki/Application-Configurations)
+* [Internationlizaton (i18n)](/ashishanexpert/kick-start-web/wiki/Translation-Manager-(i18n)) integrated for base HTML and templating
 * Shared Scope cross modules for sharing data, functions etc.
 * Common utility available
