@@ -19,7 +19,7 @@ define(function (require) {
 
 This return an Object with all the methods you keep in it. So you can define all the helper functions here which you would be using everywhere.
 
-## Using Utility
+## Using Utilities
 First of all you need to inject this in the module where you want to use some of the methods defined in utility library. Here is how you can inject it:
 <pre>var utils = require("utils");</pre>
 
