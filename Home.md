@@ -11,4 +11,4 @@ Here are the features listed of it:
 * [Application level standalone configuration](/ashishanexpert/kick-start-web/wiki/Application-Configurations)
 * [Internationlizaton (i18n)](/ashishanexpert/kick-start-web/wiki/Translation-Manager-(i18n)) integrated for base HTML and templating
 * Shared Scope cross modules for sharing data, functions etc.
-* [Common utility available](/ashishanexpert/kick-start-web/wiki/Common-Utility-Library)
+* [Common utility](/ashishanexpert/kick-start-web/wiki/Common-Utility-Library) available
