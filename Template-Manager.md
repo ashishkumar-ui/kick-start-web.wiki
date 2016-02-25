@@ -5,8 +5,9 @@ You need to inject the template manager first in the module where you need it. T
 <pre>var template = require("templateManager");</pre>
 
 It returns an object with 2 things in it:
-- api: reference of handlebarjs
-- repository: object collection of all the templates
+- **api**: reference of handlebarjs
+- **repository**: object collection of all the templates
+- **load**: Loads external template and makes it available in repository
 
 > Note: all the partials are also registered during the template manager initialization.
 
@@ -75,4 +76,14 @@ It's exactly the same way, you use partials in handlebarjs. Here is an example:
 		&lt;/div>
 	&lt;/div>
 &lt;/script>
+</pre>
+
+## Loading External templates
+You can load template from any external files too. All you need to do is to use the **load** method exposed from the API. Here is an example below:
+<pre>
+// Syntax
+template.load(templateUrl, templateName);
+
+// Example
+template.load("partial.html", "externalTemplateExample");
 </pre>
